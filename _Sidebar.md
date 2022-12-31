@@ -3,9 +3,9 @@
 # [Описание проекта](https://github.com/qzeleza/kotomka/wiki/Home)
 * [Возможности](https://github.com/qzeleza/kotomka/wiki#возможности)
 * [Архитектуры сборки](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-архитектуры-entware)
-* [Известные ограничения](https://github.com/qzeleza/kotomka/wiki#известные-ограничения)
-* [Основные принципы сборки](https://github.com/qzeleza/kotomka/wiki#основные-принципы-сборки)
-* [Поддерживаемые команды сборки](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-команды-сборки)
+* [Ограничения](https://github.com/qzeleza/kotomka/wiki#известные-ограничения)
+* [Принципы сборки](https://github.com/qzeleza/kotomka/wiki#основные-принципы-сборки)
+* [Команды сборки](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-команды-сборки)
 * [Новости и форум](https://github.com/qzeleza/kotomka/wiki/Home/_edit#новости-о-проекте-и-форум)
 * [Используемое ПО](https://github.com/qzeleza/kotomka/wiki#используемые-в-проекте-продукты)
 
