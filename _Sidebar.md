@@ -16,10 +16,10 @@
 * [Другие возможности](https://github.com/qzeleza/kotomka/wiki/Команды-запуска)
 
 # [Структура проекта](https://github.com/qzeleza/kotomka/wiki/Структура-проекта)
-* [Основные файлы КОТОМКИ](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#основные-файлы-котомки)
-* [Директория проекта КОТОМКА](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#директория-проекта-котомка)
-* [Директории c исходным кодом](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#директории-c-исходным-кодом)
-* [Файлы поддержки проекта](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#файлы-поддержки-проекта)
+* [Основные файлы](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#основные-файлы-котомки)
+* [Директория проекта](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#директория-проекта-котомка)
+* [Директории c исходниками](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#директории-c-исходным-кодом)
+* [Файлы поддержки](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#файлы-поддержки-проекта)
 
 
 * []()
