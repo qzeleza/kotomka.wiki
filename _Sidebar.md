@@ -11,7 +11,7 @@
 
 
 # [Установка и сборка](https://github.com/qzeleza/kotomka/wiki/Установка-и-сборка)
-* [Подготовительные действия](https://github.com/qzeleza/kotomka/wiki/Установка-и-сборка#подготовительные-действия)
+* [Подготовка](https://github.com/qzeleza/kotomka/wiki/Установка-и-сборка#подготовительные-действия)
 * [Разработка проекта](https://github.com/qzeleza/kotomka/wiki/Установка-и-сборка#Разработка-проекта)
 * [Другие возможности](https://github.com/qzeleza/kotomka/wiki/Команды-запуска)
 
