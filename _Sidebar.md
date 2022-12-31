@@ -33,3 +33,15 @@
 - [root \<arch](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#root--arch)
 - [debug](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#debug)
 - [test](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#test)
+
+# [Файл конфигурации](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации)
+- [Язык разработки](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#язык-разработки)
+- [Версия сборки](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#версия-сборки)
+- [Параметры приложения](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#параметры-разрабатываемого-приложения)
+- [Секции манифеста](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#секции-манифеста)
+- [Автор проекта](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#данные-автора-проекта)
+- [Данные устройств](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#данные-устройств)
+- [Архитектуры сборки](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#список-архитектур)
+- [Структура папок](https://github.com/qzeleza/kotomka/wiki/Файл-конфигурации#структура-исходников)
+
+
