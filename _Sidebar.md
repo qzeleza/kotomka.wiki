@@ -2,7 +2,7 @@
 
 # [Описание проекта](https://github.com/qzeleza/kotomka/wiki/Home)
 * [Возможности](https://github.com/qzeleza/kotomka/wiki#возможности)
-* [Поддерживаемые архитектуры Entware](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-архитектуры-entware)
+* [Архитектуры сборки](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-архитектуры-entware)
 * [Известные ограничения](https://github.com/qzeleza/kotomka/wiki#известные-ограничения)
 * [Основные принципы сборки](https://github.com/qzeleza/kotomka/wiki#основные-принципы-сборки)
 * [Поддерживаемые команды сборки](https://github.com/qzeleza/kotomka/wiki#поддерживаемые-команды-сборки)
