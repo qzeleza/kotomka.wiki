@@ -29,8 +29,8 @@
 - [make ver](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#make-ver)
 - [make ver \<N>](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#make-ver-n)
 - [copy](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#copy)
-- [term \<arch>](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#term--arch)
-- [root \<arch](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#root--arch)
+- [term](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#term--arch)
+- [root](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#root--arch)
 - [debug](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#debug)
 - [test](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#test)
 
