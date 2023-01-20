@@ -22,7 +22,6 @@
 * [Файлы поддержки](https://github.com/qzeleza/kotomka/wiki/Структура-проекта#файлы-поддержки-проекта)
 
 # [Команды проекта](https://github.com/qzeleza/kotomka/wiki/Команды-запуска)
-- [init](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#init)
 - [build](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#build)
 - [rebuild](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#rebuild)
 - [make](https://github.com/qzeleza/kotomka/wiki/Команды-запуска#make-)
